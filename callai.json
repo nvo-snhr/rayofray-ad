@@ -1,16 +1,34 @@
 {
   "version": 2,
-  "updatedAt": "2026-07-04T08:01:31Z",
+  "updatedAt": "2026-07-25T21:31:52Z",
   "_note": "ad-ops ダッシュボードで編集。id=計測キー（拡張が c= を自動付与）。href は /go 計測ハブ経由。",
   "creatives": [
     {
       "id": "footer-b",
       "placement": "footer",
       "type": "text",
-      "body": "顧客リストをサイドパネル管理",
-      "badge": "近日公開",
-      "cta": "callAIを見る →",
-      "href": "https://api.rayofray.com/go?app=callai&slot=footer&u=https%3A%2F%2Frayofray.com%2Fextensions%2Fcall-ai%2F"
+      "body": "フォーム営業はAIでサッと送信",
+      "badge": "無料",
+      "cta": "formAIを見る→",
+      "href": "https://api.rayofray.com/go?app=callai&slot=footer&u=https%3A%2F%2Frayofray.com%2Fextensions%2Fform-ai%2F"
+    },
+    {
+      "id": "footer-a",
+      "placement": "header",
+      "type": "text",
+      "body": "ﾌｫｰﾑ営業AI",
+      "badge": "無料",
+      "cta": "formAI→",
+      "href": "https://api.rayofray.com/go?app=callai&slot=header&u=https%3A%2F%2Frayofray.com%2Fextensions%2Fform-ai%2F"
+    },
+    {
+      "id": "footer-c",
+      "placement": "widget",
+      "type": "text",
+      "body": "フォーム営業はAIでサッと送信",
+      "badge": "無料",
+      "cta": "formAIを見る→",
+      "href": "https://api.rayofray.com/go?app=callai&slot=widget&u=https%3A%2F%2Frayofray.com%2Fextensions%2Fform-ai%2F"
     }
   ]
 }
