@@ -1,24 +1,24 @@
 {
   "version": 2,
-  "updatedAt": "2026-07-20T23:47:21Z",
+  "updatedAt": "2026-11-29T20:46:31Z",
   "_note": "ad-ops ダッシュボードで編集。id=計測キー（拡張が c= を自動付与）。href は /go 計測ハブ経由。",
   "creatives": [
     {
       "id": "footer-a",
       "placement": "footer",
       "type": "text",
-      "body": "クリックひとつでCSVへ！リスト作成ツール",
-      "badge": "近日公開",
-      "cta": "Listsnapを見る →",
+      "body": "ﾘｽﾄ作成を1ｸﾘｯｸで瞬時に。",
+      "badge": "無料",
+      "cta": "無料で使う→",
       "href": "https://api.rayofray.com/go?app=formai&slot=footer&u=https%3A%2F%2Frayofray.com%2Fextensions%2Flistsnap%2F"
     },
     {
       "id": "footer-b",
       "placement": "header",
       "type": "text",
-      "body": "リスト作成ツール",
-      "badge": "近日公開",
-      "cta": "Listsnap →",
+      "body": "Listsnap",
+      "badge": "無料",
+      "cta": "リスト作成する",
       "href": "https://api.rayofray.com/go?app=formai&slot=header&u=https%3A%2F%2Frayofray.com%2Fextensions%2Flistsnap%2F"
     }
   ]
