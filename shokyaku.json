@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "updatedAt": "2026-11-30T00:00:00+09:00",
+  "_note": "かんたん減価償却（rayofray.com/apps/genka-shokyaku/）の広告枠。サイト側は受信のみ・計測なし＝比較は遷移先 GA4 の utm_campaign（=id）。type=text は textContent 描画。href は https かつ rayofray.com のみ（サイト側で検証）。自社商材3本・受託開発 weight 2。正本＝extension-agent-team の shokyaku-calc/docs/ad/shokyaku.json。",
+  "creatives": [
+    {
+      "id": "shokyaku-formai-a",
+      "type": "text",
+      "placement": "result",
+      "badge": "Ray of Ray",
+      "body": "問い合わせフォームへの営業文の入力を、AIが下書きして手伝う Chrome 拡張「FormAI」。無料プランあり。",
+      "cta": "FormAI を見る",
+      "href": "https://rayofray.com/extensions/form-ai/?utm_source=genka-shokyaku&utm_medium=site_pr&utm_content=result&utm_campaign=shokyaku-formai-a",
+      "weight": 1
+    },
+    {
+      "id": "shokyaku-listsnap-a",
+      "type": "text",
+      "placement": "result",
+      "badge": "Ray of Ray",
+      "body": "Webページに並んだ一覧を、クリックで選んで表（CSV）にする Chrome 拡張「ListSnap」。営業先リストづくりに。",
+      "cta": "ListSnap を見る",
+      "href": "https://rayofray.com/extensions/listsnap/?utm_source=genka-shokyaku&utm_medium=site_pr&utm_content=result&utm_campaign=shokyaku-listsnap-a",
+      "weight": 1
+    },
+    {
+      "id": "shokyaku-custom-dev-a",
+      "type": "text",
+      "placement": "result",
+      "badge": "Ray of Ray",
+      "body": "このツールの運営者です。見積・リスト管理など、お仕事に合わせた専用ツールの開発もご相談いただけます。",
+      "cta": "Ray of Ray について",
+      "href": "https://rayofray.com/?utm_source=genka-shokyaku&utm_medium=site_pr&utm_content=result&utm_campaign=shokyaku-custom-dev-a",
+      "weight": 2
+    }
+  ]
+}
